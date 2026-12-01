@@ -24,7 +24,7 @@ Each group member is responsible for managing the requirements, use case modelin
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | MUHAMMAD ZAIDAN HARITH BIN ZALATEF | S86355 | 
 | 2 | MUHAMMAD AZRUL NAUFAL BIN MOHD AZIZI | S85072 |
-| 3 | MUHAMMAD AQIL DANISH BIN YUSOFF | S97290 |
+| 3 | MUHAMMAD AQIL DANISH BIN YUSOFF | S87290 |
 | 4 | MUHAMMAD HAZIQ HAIKAL BIN ZAIDI | S85722 |
 ---
 
