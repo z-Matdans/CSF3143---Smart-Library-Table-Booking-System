@@ -6,6 +6,13 @@
 ## 1. Project Background
 
 ### 1.1 Problem Statement and Justification
+Currently, the libary at PSNZ still using a FIFO concept for the use of study seats and study booths. There is no manual od digital system for students to check avaibility or to book a seat in advance.
+
+As a result, student often have to walk from one floor to another just to find a empty seat, which waste time and cause a frustration, especially during peak periods such as examination weeks and assignment submission weeks. At the same time, libary satff have no real-time method to monitor the total number of students entering, or to know whether the zone has been full.
+
+This also leads to other issues such as seats being empty but reserved with bags, and student not knowing how long booth can be used. Without accurate usage data, staff also find it difficult to manage the seating capacity efficientlu.
+
+Therefore, there is a need for Smart Libary Booking System that allows students to view real-time seat avaibility, book a seat in advance, and allows staff to monitor seat usage and sensor status through an Admin Dashboard.
 
 ---
 
@@ -17,8 +24,8 @@ Each group member is responsible for managing the requirements, use case modelin
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | MUHAMMAD ZAIDAN HARITH BIN ZALATEF | S86355 | 
 | 2 | MUHAMMAD AZRUL NAUFAL BIN MOHD AZIZI | S85072 |
-| 3 |  |  |
-| 4 |  |  |
+| 3 | MUHAMMAD AQIL DANISH BIN YUSOFF | S97290 |
+| 4 | MUHAMMAD HAZIQ HAIKAL BIN ZAIDI | S85722 |
 ---
 
 ## 3. Project Timeline & Milestones
