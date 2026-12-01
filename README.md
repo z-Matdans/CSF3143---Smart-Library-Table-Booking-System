@@ -32,6 +32,7 @@ Each group member is responsible for managing the requirements, use case modelin
 
 | Week / Date | Milestone / Activity | Status |
 | :--- | :--- | :--- |
+|WEEK 3 22/10/2026| PROJECT TITLE & CREATE GITHUB REPOSITORY | DONE|
 
 ---
 
