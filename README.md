@@ -16,6 +16,9 @@ Each group member is responsible for managing the requirements, use case modelin
 | No. | Member Name | Matric No. | Assigned Core Module / Function | Key Responsibilities |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | MUHAMMAD ZAIDAN HARITH BIN ZALATEF | S86355 | 
+| 2 | MUHAMMAD AZRUL NAUFAL BIN MOHD AZIZI | S85072 |
+| 3 |  |  |
+| 4 |  |  |
 ---
 
 ## 3. Project Timeline & Milestones
