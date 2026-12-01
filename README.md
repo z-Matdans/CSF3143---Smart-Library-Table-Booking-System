@@ -6,7 +6,7 @@
 ## 1. Project Background
 
 ### 1.1 Problem Statement and Justification
-Currently, the libary at PSNZ still using a FIFO concept for the use of study seats and study booths. There is no manual od digital system for students to check avaibility or to book a seat in advance.
+Currently, the libary at PSNZ still using a FIFO concept for the use of study seats and study booths. There is no manual oR digital system for students to check avaibility or to book a seat in advance.
 
 As a result, student often have to walk from one floor to another just to find a empty seat, which waste time and cause a frustration, especially during peak periods such as examination weeks and assignment submission weeks. At the same time, libary satff have no real-time method to monitor the total number of students entering, or to know whether the zone has been full.
 
