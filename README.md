@@ -30,7 +30,7 @@ The *Smart Library Table Booking System (UMT)* is a campus facility and study-sp
 * *Library Staff and Administrators:* Improves oversight of seating availability, reduces disputes over unattended tables, and supplies occupancy data for space and peak-period management.
 
 ---
-## 2. Team Structure & Module Roles
+### 1.3 Team Structure & Module Roles
 
 Each group member is responsible for managing the requirements, use case modeling, and UI design for one core module:
 
@@ -41,7 +41,7 @@ Each group member is responsible for managing the requirements, use case modelin
 | 3 | MUHAMMAD AQIL DANISH BIN YUSOFF | S87290 |
 | 4 | MUHAMMAD HAZIQ HAIKAL BIN ZAIDI | S85722 |
 ---
-## 1.3 Project Timeline & Milestones
+#### 1.3.1 Project Timeline & Milestones
 
 | Week / Date | Milestone / Activity | Status |
 | :--- | :--- | :--- |
