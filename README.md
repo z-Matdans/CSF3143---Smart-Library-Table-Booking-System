@@ -70,7 +70,7 @@ Each group member is responsible for managing the requirements, use case modelin
 ### 2.2 Functional Requirement
 Functional requirements define the actions the system must take in accepting and processing inputs, and processing and generating outputs, based on validated stakeholder needs.
 
-## Module 1: Table Discovery & Slot Booking
+#### Module 1: Table Discovery & Slot Booking
 |No. | Requirement Description |
 | :--- | :--- |
 | 1 | The system shall authenticate UMT users and verify their eligibility before allowing table reservations. |
@@ -78,21 +78,21 @@ Functional requirements define the actions the system must take in accepting and
 | 3 | The system shall validate that the selected table and time slot are available and do not overlap with existing reservations or maintenance blocks. |
 | 4 | The system shall record valid bookings, generate a unique booking confirmation ID, and update the table status to reserved. |
 
-## Module 2: Check-In, Occupancy & Release Management
+#### Module 2: Check-In, Occupancy & Release Management
 | NO. | Requirement Description |
 | :--- | :--- |
 | 1 | The system shall allow users to submit a check-in action upon arrival and update the booking status to occupied. |
 | 2 | The system shall monitor elapsed time after the reservation start time and automatically release unclaimed tables once the grace period expires. |
 | 3 | The system shall log no-show or late check-in events against the user's account according to library policy and return released slots to the available pool. |
 
-## Module 3: Booking History, Modifications & Notifications
+#### Module 3: Booking History, Modifications & Notifications
 | ID | Requirement Description |
 | :--- | :--- |
 | 1 | The system shall retrieve and display a user's upcoming, active, and past table reservations. |
 | 2 | The system shall process cancellation or time-slot modification requests when submitted before the policy cut-off time and update slot availability accordingly. |
 | 3 | The system shall generate and send timely notifications for booking confirmations, upcoming session reminders, grace-period warnings, and automatic releases. |
 
-## Module 4: Administration & Utilization Reporting
+#### Module 4: Administration & Utilization Reporting
 | NO. | Requirement Description |
 | :--- | :--- |
 | 1 | The system shall allow authorized library staff and administrators to add, update, or deactivate library zones, tables, operating hours, and booking rules. |
