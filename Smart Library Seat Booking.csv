@@ -1,18 +1,169 @@
-"Timestamp","What is your current year of study? ","  How often do you visit the library in a week?  ","During which time slots do you most frequently study or work in the library? (Select all that apply)","On average, how long do you spend in the library per session?  ","Have you ever experienced difficulty finding an available seat or study booth in the library, especially during peak hours or exam weeks?  ","How much time do you usually spend walking around looking for an empty seat?  ","What are the main issues you face when looking for a seat in the library?  ","Has the lack of an online seat-checking system ever caused you to cancel your plans to study at the library?  ","""I need a real-time digital layout map accessible via a web application so I can check seat availability before heading to the library.""
+# Student Survey Results – Smart Library Table Booking System (UMT)
 
-","""An online pre-booking feature via the web application (holding a seat for up to 30 minutes before arrival) would help me plan my study sessions more efficiently."" ","""The web application should automatically cancel a reservation if the user fails to arrive and occupy the seat within 30 minutes to prevent space wastage."" ","""Physical LED status lights on each desk (e.g., Green = Available, Red = Reserved/Occupied) synced with the web application would make it easier to identify reserved seats from a distance."" ","Do you prefer accessing this booking system through a web browser (via a link or QR code) rather than downloading a dedicated mobile application?  ","Which device would you most frequently use to access this booking web application?  ","What additional features or information (e.g., power outlet availability, quiet zone indicators, desk capacity) would you like to see included in this web application?  "
-"2026/11/16 11:43:52 PM GMT+8","Year 1","Rarely","Evening (2:00 PM – 5:00 PM)","1 - 2 hours","Sometimes","Less than 5 minutes","Having to walk around the entire library (floor to floor) due to a lack of availability information;Difficulty finding desks with working power outlets.","Sometimes","4","4","4","4","No, I prefer a dedicated mobile app","Smartphone",""
-"2026/11/17 11:03:44 AM GMT+8","Year 1","1 - 2 times a week","Morning (8:00 AM – 12:00 PM);Evening (2:00 PM – 5:00 PM)","3 - 4 hours","Yes, very often","5 to 15 minutes","Having to walk around the entire library (floor to floor) due to a lack of availability information;Difficulty finding desks with working power outlets.","Yes, very often","5","4","5","3","Yes, strongly prefer","Tablet",""
-"2026/11/17 11:10:25 AM GMT+8","Year 3","Rarely","Evening (2:00 PM – 5:00 PM)","Less than a hour","Yes, very often","I leave immediately because no seats are available","Having to walk around the entire library (floor to floor) due to a lack of availability information;""Seat hogging"" (seats occupied by unattended bags or books for long periods).;Difficulty finding desks with working power outlets.","Yes, very often","5","5","5","5","Yes, strongly prefer","Smartphone",""
-"2026/11/17 11:14:57 AM GMT+8","Year 1","1 - 2 times a week","Evening (2:00 PM – 5:00 PM)","1 - 2 hours","Sometimes","Less than 5 minutes","Having to walk around the entire library (floor to floor) due to a lack of availability information","Yes, very often","4","3","4","4","Neutral","Smartphone","none"
-"2026/11/17 11:16:11 AM GMT+8","Year 1","Rarely","Morning (8:00 AM – 12:00 PM)","3 - 4 hours","Sometimes","Less than 5 minutes","Having to walk around the entire library (floor to floor) due to a lack of availability information","Never","3","4","5","5","Neutral","Smartphone","."
-"2026/11/17 11:53:49 AM GMT+8","Year 2","Rarely","Night (8:00 PM – 10:00 PM)","3 - 4 hours","Sometimes","5 to 15 minutes","Having to walk around the entire library (floor to floor) due to a lack of availability information","Sometimes","3","3","3","3","Neutral","Smartphone","Quiet zone"
-"2026/11/22 12:39:55 AM GMT+8","Year 1","Rarely","Evening (2:00 PM – 5:00 PM)","1 - 2 hours","Sometimes","5 to 15 minutes","""Seat hogging"" (seats occupied by unattended bags or books for long periods).","Sometimes","3","3","4","4","Neutral","Smartphone",""
-"2026/11/22 12:53:44 AM GMT+8","Year 1","1 - 2 times a week","Morning (8:00 AM – 12:00 PM);Evening (2:00 PM – 5:00 PM)","1 - 2 hours","Sometimes","Less than 5 minutes","Difficulty finding desks with working power outlets.","Never","4","5","5","5","Yes, strongly prefer","Smartphone","-"
-"2026/11/22 6:19:07 AM GMT+8","Year 1","Rarely","Evening (2:00 PM – 5:00 PM)","Less than a hour","Sometimes","I leave immediately because no seats are available","""Seat hogging"" (seats occupied by unattended bags or books for long periods).","Sometimes","4","4","4","4","Neutral","Smartphone",""
-"2026/11/22 8:36:13 AM GMT+8","Year 3","Rarely","Evening (2:00 PM – 5:00 PM);Night (8:00 PM – 10:00 PM)","3 - 4 hours","Yes, very often","5 to 15 minutes","Having to walk around the entire library (floor to floor) due to a lack of availability information","Sometimes","4","4","5","5","Neutral","Smartphone",""
-"2026/11/22 9:16:25 AM GMT+8","Year 1","3 - 4 times a week","Morning (8:00 AM – 12:00 PM);Evening (2:00 PM – 5:00 PM)","1 - 2 hours","Sometimes","Less than 5 minutes","Having to walk around the entire library (floor to floor) due to a lack of availability information","Yes, very often","4","4","4","4","Yes, strongly prefer","Tablet",""
-"2026/11/22 1:09:48 PM GMT+8","Year 1","Daily","Morning (8:00 AM – 12:00 PM);Evening (2:00 PM – 5:00 PM)","3 - 4 hours","Yes, very often","More than 15 minutes","Having to walk around the entire library (floor to floor) due to a lack of availability information;""Seat hogging"" (seats occupied by unattended bags or books for long periods).;Difficulty finding desks with working power outlets.","Yes, very often","5","5","5","5","Neutral","Smartphone","Make this system be using by PSNZ "
-"2026/11/22 1:12:57 PM GMT+8","Year 1","1 - 2 times a week","Night (8:00 PM – 10:00 PM)","1 - 2 hours","Yes, very often","Less than 5 minutes","Having to walk around the entire library (floor to floor) due to a lack of availability information;""Seat hogging"" (seats occupied by unattended bags or books for long periods).","Yes, very often","5","3","5","5","Yes, strongly prefer","Smartphone","None"
-"2026/11/22 1:13:44 PM GMT+8","Year 3","3 - 4 times a week","Evening (2:00 PM – 5:00 PM)","3 - 4 hours","Yes, very often","More than 15 minutes","Having to walk around the entire library (floor to floor) due to a lack of availability information;""Seat hogging"" (seats occupied by unattended bags or books for long periods).;Difficulty finding desks with working power outlets.","Yes, very often","5","4","4","4","Neutral","Smartphone",""
-"2026/11/22 1:16:39 PM GMT+8","Year 3","3 - 4 times a week","Evening (2:00 PM – 5:00 PM)","More than 5 hours","Yes, very often","5 to 15 minutes","Having to walk around the entire library (floor to floor) due to a lack of availability information;Difficulty finding desks with working power outlets.","Yes, very often","3","2","5","4","Yes, strongly prefer","Laptop","Power outlet availablity should be added more"
+**Course:** CSF3143 Basics of Software Engineering  
+**Total Respondents:** 15 UMT Students  
+**Collection Period:** 16 November 2026 – 22 November 2026  
+
+---
+
+### Q1. What is your current year of study?
+```mermaid
+pie showData
+    title Current Year of Study
+    "Year 1" : 10
+    "Year 3" : 4
+    "Year 2" : 1
+```
+
+---
+
+### Q2. How often do you visit the library in a week?
+```mermaid
+pie showData
+    title Library Visit Frequency per Week
+    "Rarely" : 7
+    "1 - 2 times a week" : 4
+    "3 - 4 times a week" : 3
+    "Daily" : 1
+```
+
+---
+
+### Q3. During which time slots do you most frequently study or work in the library? *(Select all that apply)*
+```mermaid
+xychart-beta
+    title "Preferred Study Time Slots (Responses out of 15)"
+    x-axis ["Morning (8AM-12PM)", "Evening (2PM-5PM)", "Night (8PM-10PM)"]
+    y-axis "Respondents" 0 --> 15
+    bar [5, 12, 3]
+```
+
+---
+
+### Q4. On average, how long do you spend in the library per session?
+```mermaid
+pie showData
+    title Average Duration per Session
+    "1 - 2 hours" : 6
+    "3 - 4 hours" : 6
+    "Less than an hour" : 2
+    "More than 5 hours" : 1
+```
+
+---
+
+### Q5. Have you ever experienced difficulty finding an available seat or study booth, especially during peak hours or exam weeks?
+```mermaid
+pie showData
+    title Difficulty Finding Available Seats During Peak Hours
+    "Sometimes" : 8
+    "Yes, very often" : 7
+```
+
+---
+
+### Q6. How much time do you usually spend walking around looking for an empty seat?
+```mermaid
+pie showData
+    title Time Spent Searching for an Empty Seat
+    "Less than 5 minutes" : 6
+    "5 to 15 minutes" : 5
+    "More than 15 minutes" : 2
+    "Leave immediately (no seats)" : 2
+```
+
+---
+
+### Q7. What are the main issues you face when looking for a seat in the library? *(Select all that apply)*
+```mermaid
+xychart-beta
+    title "Main Seat-Finding Issues (Responses out of 15)"
+    x-axis ["Walk Floor-to-Floor", "Lack of Power Outlets", "Seat Hogging (Bags)"]
+    y-axis "Respondents" 0 --> 15
+    bar [12, 7, 6]
+```
+
+---
+
+### Q8. Has the lack of an online seat-checking system ever caused you to cancel your plans to study at the library?
+```mermaid
+pie showData
+    title Cancelled Library Plans Due to No Online Seat Checker
+    "Yes, very often" : 8
+    "Sometimes" : 5
+    "Never" : 2
+```
+
+---
+
+### Q9. "I need a real-time digital layout map accessible via a web application so I can check seat availability before heading to the library." *(1 = Strongly Disagree, 5 = Strongly Agree)*
+```mermaid
+xychart-beta
+    title "Need for Real-Time Digital Layout Map (Scale 1-5)"
+    x-axis ["1", "2", "3", "4", "5"]
+    y-axis "Respondents" 0 --> 10
+    bar [0, 0, 4, 6, 5]
+```
+
+---
+
+### Q10. "An online pre-booking feature via the web application (holding a seat for up to 30 minutes before arrival) would help me plan my study sessions more efficiently." *(Scale 1-5)*
+```mermaid
+xychart-beta
+    title "Usefulness of 30-Minute Online Pre-Booking (Scale 1-5)"
+    x-axis ["1", "2", "3", "4", "5"]
+    y-axis "Respondents" 0 --> 10
+    bar [0, 1, 4, 7, 3]
+```
+
+---
+
+### Q11. "The web application should automatically cancel a reservation if the user fails to arrive and occupy the seat within 30 minutes to prevent space wastage." *(Scale 1-5)*
+```mermaid
+xychart-beta
+    title "Support for 30-Minute Auto-Cancellation Policy (Scale 1-5)"
+    x-axis ["1", "2", "3", "4", "5"]
+    y-axis "Respondents" 0 --> 10
+    bar [0, 0, 1, 6, 8]
+```
+
+---
+
+### Q12. "Physical LED status lights on each desk (Green = Available, Red = Reserved/Occupied) synced with the web application would make it easier to identify reserved seats from a distance." *(Scale 1-5)*
+```mermaid
+xychart-beta
+    title "Usefulness of Physical LED Desk Indicators (Scale 1-5)"
+    x-axis ["1", "2", "3", "4", "5"]
+    y-axis "Respondents" 0 --> 10
+    bar [0, 0, 2, 7, 6]
+```
+
+---
+
+### Q13. Do you prefer accessing this booking system through a web browser (via a link or QR code) rather than downloading a dedicated mobile application?
+```mermaid
+pie showData
+    title Preference for Web Browser vs Dedicated Mobile App
+    "Neutral" : 8
+    "Yes, strongly prefer" : 6
+    "No, prefer mobile app" : 1
+```
+
+---
+
+### Q14. Which device would you most frequently use to access this booking web application?
+```mermaid
+pie showData
+    title Primary Device Used to Access Booking System
+    "Smartphone" : 12
+    "Tablet" : 2
+    "Laptop" : 1
+```
+
+---
+
+### Q15. Additional Features & Suggestions *(Open-Ended Responses)*
+Out of 15 respondents, 12 left the field blank or answered "None", while **3 respondents** provided specific feedback:
+- **Quiet Zone Indicators:** Show quiet study areas clearly on the layout map.
+- **Power Outlet Availability:** Add more power outlet details and availability indicators per desk.
+- **Actual Implementation at PSNZ:** Requested for this system to be officially adopted by PSNZ.
