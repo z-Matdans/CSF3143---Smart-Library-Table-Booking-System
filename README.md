@@ -51,8 +51,12 @@ Each group member is responsible for managing the requirements, use case modelin
 |WEEK 12: 24/12/2026| FINAL REPORT SUBMISSION |-|
 ---
 
-## 3. 
+## 2. System Requirements
 ---
+### 2.1 Stakeholder Identification & Requirement Gathering
+---
+### 2.2 Functional Requirement
+
 
 # 4. Repository Structure
 * `docs/meetings/` – Meeting minutes & discussion logs
