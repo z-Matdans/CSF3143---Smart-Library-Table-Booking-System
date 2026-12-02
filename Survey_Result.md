@@ -8,6 +8,7 @@
 
 ### Q1. What is your current year of study?
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': { 'pie1': '#60A5FA', 'pie2': '#34D399', 'pie3': '#FBBF24', 'pie4': '#F87171', 'pieTitleTextColor': '#1F2937', 'pieLegendTextColor': '#1F2937' }}}%%
 pie showData
     title Current Year of Study
     "Year 1" : 10
