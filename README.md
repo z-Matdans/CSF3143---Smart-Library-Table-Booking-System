@@ -87,6 +87,20 @@ Functional requirements define the actions the system must take in accepting and
 | 2 | The system shall allow authorized staff to review occupancy statuses, handle manual check-ins/releases or policy overrides, and manage user violation records. |
 | 3 | The system shall process reservation and occupancy data over a selected date range to generate utilization and peak-hour summary reports
 
+---
+### 2.3 Non-Functional Requirement
+| Category | Requirement Title | Description |
+| --- | --- | --- |
+| *Performance* | Fast Booking & Locker Response | Users should not be kept waiting—checking court availability, confirming a slot, and unlocking an equipment locker must happen within 2 seconds during normal usage. |
+| *Availability* | Reliable System & Locker Uptime | The booking platform should remain accessible at least 99.5% of the time, and smart lockers must include backup alerts or manual overrides if the internet connection drops. |
+| *Scalability* | Smooth Peak-Hour Traffic | The system must comfortably support many players booking slots and renting gear at the same time during busy evenings and weekends without slowing down or causing double bookings. |
+| *Security* | Safe Login & Locker Access | User accounts, booking passes, and locker unlock requests must be encrypted and restricted by role (Member, Staff, Admin) so only authorized users can access their reserved facilities and equipment. |
+| *Reliability* | Accurate Booking & Rental Records | Slot reservations, payment deductions, and locker checkout logs must stay properly synced so players are never charged if a locker fails to open or a slot becomes unavailable. |
+| *Usability* | Easy Mobile & Self-Service Use | The booking screen and self-service locker instructions should be clear, mobile-friendly, and easy to read quickly even in bright outdoor fields or dim indoor courts. |
+| *Maintainability* | Organized Code & Documentation | Project files (docs/meetings/, docs/requirements/, docs/design/) and system modules must be neatly structured and documented so each team member can update their part easily. |
+| *Auditability* | Clear Activity & Locker History | Every booking update, locker unlock/return event, and admin change should be automatically logged with timestamps and user details to help resolve disputes or missing gear issues. |
+| *Interoperability* | Smooth Hardware & Payment Sync | The software must communicate reliably with smart locker sensors and connect cleanly with online payment gateways without manual intervention. |
+| *Data Privacy* | Protection of User Information | Personal details, booking history, and payment records of players must be kept confidential and protected against unauthorized access. |
 
 # 4. Repository Structure
 * `docs/meetings/` – Meeting minutes & discussion logs
