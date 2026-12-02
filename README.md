@@ -89,19 +89,15 @@ Functional requirements define the actions the system must take in accepting and
 
 ---
 ### 2.3 Non-Functional Requirement
-
 | Category | Requirement Title | Description |
 | :--- | :--- | :--- |
 | *Performance* | Fast Search & Booking Response | Filtering library tables, viewing live slot availability, confirming a booking, and checking in should finish within 2 seconds during normal library use. |
-| *Availability* | Steady System Availability | The booking system should stay accessible at least 99.5% of the time during library hours, and show a clear message if a table or zone is temporarily unavailable. |
-| *Scalability* | Handling Peak Exam Traffic | The system should support many UMT students searching, booking, and checking in at the same time during exam and assignment peaks without slowing down or double-booking tables. |
+| *Availability* | Steady System Availability | The booking system should stay accessible at least 99.5% of the time during library hours, and show a clear notice if a table or zone is temporarily unavailable. |
+| *Scalability* | Handling Peak Exam Traffic | The system should handle many UMT students searching, booking, and checking in at the same time during exam and assignment peaks without slowing down or double-booking tables. |
 | *Security* | UMT Login & Role Control | Login details, sessions, and actions should be protected and limited by role (Student, Library Staff, Admin) so users can only access features meant for them. |
 | *Reliability* | Accurate Booking & Check-In State | Reservations, check-ins, grace-period timers, and automatic releases need to stay in sync so students are not wrongly marked as no-shows or given conflicting slots. |
 | *Usability* | Easy Use on Phone or Laptop | The layout should work smoothly on mobile screens and laptops so students moving around PSNZ can find or manage a table quickly without confusion. |
-| *Maintainability* | Clean Project & Repo Structure | Source code and repository folders (`docs/meetings/`, `docs/requirements/`, `docs/design/`) should be neatly arranged so every group member can update their module easily. |
-| *Auditability* | Clear Action & Change Logs | Bookings, changes, cancellations, check-ins, auto-releases, and staff overrides should be logged with time and user info to help resolve disputes or review rule breaches. |
-| *Interoperability* | Smooth System & Data Sync | The system should connect reliably with UMT login, database storage, and occupancy tracking so table availability stays up to date without manual rework. |
-| *Data Privacy* | Student Data Protection | Student profiles, booking records, and penalty logs should be kept safe from unauthorized access and handled properly according to university privacy rules. |
+
 # 4. Repository Structure
 * `docs/meetings/` – Meeting minutes & discussion logs
 * `docs/requirements/` – Stakeholder interview notes, survey results & requirement specs
