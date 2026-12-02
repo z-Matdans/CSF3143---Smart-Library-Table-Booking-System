@@ -54,6 +54,18 @@ Each group member is responsible for managing the requirements, use case modelin
 ## 2. System Requirements
 ---
 ### 2.1 Stakeholder Identification & Requirement Gathering
+
+#### Stakeholder Identification
+| Stakeholder Group | Role / Description | Key Needs & Concerns |
+| :--- | :--- | :--- |
+| **UMT Students & Researchers** | Main users who look for, book, and use study tables and booths at PSNZ. | Check live seat availability before walking from floor to floor, book slots easily on phone or laptop, check in quickly, and avoid tables being held by unattended bags. |
+| **PSNZ Library Staff** | Staff on duty who monitor study floors, enforce library rules, and assist students. | See live occupancy by zone, handle manual check-ins or releases when needed, settle seat disputes, and spot unclaimed or overdue bookings easily. |
+| **Project Development Team** | Group members responsible for gathering requirements, designing, building, and testing the system. | Clear user needs, well-defined module scopes, and accurate library policies so every feature works as expected. |
+
+#### Requirement Gathering Methods
+1. **Online Student Survey:** Shared a short questionnaire with UMT students to find out the main problems they face when looking for seats during busy weeks, how long they usually study, and what table filters matter most (such as plug points, table size, and quiet or discussion areas).
+2. **Interview with PSNZ Staff:** Spoke with library staff at Pusat Sumber Sultanah Nur Zahirah (PSNZ) to understand how seating is currently managed, what happens during peak hours, how unattended bags are handled, and what usage data helps them most.
+
 ---
 ### 2.2 Functional Requirement
 Functional requirements define the actions the system must take in accepting and processing inputs, and processing and generating outputs, based on validated stakeholder needs.
