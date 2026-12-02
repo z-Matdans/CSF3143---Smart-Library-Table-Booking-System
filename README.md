@@ -14,6 +14,14 @@ This also leads to other issues such as seats being empty but reserved with bags
 
 Therefore, there is a need for Smart Libary Booking System that allows students to view real-time seat avaibility, book a seat in advance, and allows staff to monitor seat usage and sensor status through an Admin Dashboard.
 
+### 1.3 Project Timeline & Milestones
+
+| Week / Date | Milestone / Activity | Status |
+| :--- | :--- | :--- |
+| WEEK 3: 22/10/2026| PROJECT TITLE & CREATE GITHUB REPOSITORY | DONE|
+| WEEK 5: 5/11/2026 |MILESTONE 1: REQUIREMENTS & USE CASE| -|
+| WEEK 7: 19/11/2026 |MILESTONE 2: SYSTEM DEISGN |-|
+|WEEK 12: 24/12/2026| FINAL REPORT SUBMISSION |-|
 ---
 
 ## 2. Team Structure & Module Roles
@@ -28,14 +36,7 @@ Each group member is responsible for managing the requirements, use case modelin
 | 4 | MUHAMMAD HAZIQ HAIKAL BIN ZAIDI | S85722 |
 ---
 
-## 3. Project Timeline & Milestones
-
-| Week / Date | Milestone / Activity | Status |
-| :--- | :--- | :--- |
-| WEEK 3: 22/10/2026| PROJECT TITLE & CREATE GITHUB REPOSITORY | DONE|
-| WEEK 5: 5/11/2026 |MILESTONE 1: REQUIREMENTS & USE CASE| -|
-| WEEK 7: 19/11/2026 |MILESTONE 2: SYSTEM DEISGN |-|
-|WEEK 12: 24/12/2026| FINAL REPORT SUBMISSION |-|
+## 3. 
 ---
 
 # 4. Repository Structure
