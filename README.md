@@ -71,7 +71,7 @@ Each group member is responsible for managing the requirements, use case modelin
 Functional requirements define the actions the system must take in accepting and processing inputs, and processing and generating outputs, based on validated stakeholder needs.
 
 #### Module 1: Table Discovery & Slot Booking
-|No. | Requirement Description |
+|NO. | Requirement Description |
 | :--- | :--- |
 | 1 | The system shall authenticate UMT users and verify their eligibility before allowing table reservations. |
 | 2 | The system shall accept filter inputs (zone, seating capacity, power outlet availability, study area type, date, and time slot) and display matching tables with real-time availability status. |
@@ -86,7 +86,7 @@ Functional requirements define the actions the system must take in accepting and
 | 3 | The system shall log no-show or late check-in events against the user's account according to library policy and return released slots to the available pool. |
 
 #### Module 3: Booking History, Modifications & Notifications
-| ID | Requirement Description |
+| NO. | Requirement Description |
 | :--- | :--- |
 | 1 | The system shall retrieve and display a user's upcoming, active, and past table reservations. |
 | 2 | The system shall process cancellation or time-slot modification requests when submitted before the policy cut-off time and update slot availability accordingly. |
