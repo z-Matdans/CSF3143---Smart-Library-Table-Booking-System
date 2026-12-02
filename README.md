@@ -29,8 +29,8 @@ The *Smart Library Table Booking System (UMT)* is a campus facility and study-sp
 * *UMT Students and Researchers:* Reduces time spent searching for available study tables, enforces clear reservation rules, and supports fairer access during high-demand periods.
 * *Library Staff and Administrators:* Improves oversight of seating availability, reduces disputes over unattended tables, and supplies occupancy data for space and peak-period management.
 
-
-1.3 Project Timeline & Milestones
+---
+## 1.3 Project Timeline & Milestones
 Week / Date	Milestone / Activity	Status
 WEEK 3: 22/10/2026	PROJECT TITLE & CREATE GITHUB REPOSITORY	DONE
 WEEK 5: 5/11/2026	MILESTONE 1: REQUIREMENTS & USE CASE	-
