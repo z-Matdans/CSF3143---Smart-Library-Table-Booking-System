@@ -25,7 +25,7 @@ The *Smart Library Table Booking System (UMT)* is a campus facility and study-sp
 * *Booking History, Modifications & Notifications (Module 3):* Allows users to view active and past bookings, cancel or modify reservations within policy constraints, and receive booking reminders or expiration notices.
 * *Administration & Utilization Reporting (Module 4):* Provides library staff and administrators with functions to configure tables and zones, manage policy exceptions or user violations, and generate usage reports to support resource planning.
 
-#### Beneficiaries and Operational Value
+#### Benefit and System Capabilities
 * *UMT Students and Researchers:* Reduces time spent searching for available study tables, enforces clear reservation rules, and supports fairer access during high-demand periods.
 * *Library Staff and Administrators:* Improves oversight of seating availability, reduces disputes over unattended tables, and supplies occupancy data for space and peak-period management.
 
