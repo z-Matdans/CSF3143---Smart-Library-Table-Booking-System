@@ -56,6 +56,36 @@ Each group member is responsible for managing the requirements, use case modelin
 ### 2.1 Stakeholder Identification & Requirement Gathering
 ---
 ### 2.2 Functional Requirement
+Functional requirements define the actions the system must take in accepting and processing inputs, and processing and generating outputs, based on validated stakeholder needs.
+
+## Module 1: Table Discovery & Slot Booking
+| ID | Requirement Description |
+| :--- | :--- |
+| FR-M1-01 | The system shall authenticate UMT users and verify their eligibility before allowing table reservations. |
+| FR-M1-02 | The system shall accept filter inputs (zone, seating capacity, power outlet availability, study area type, date, and time slot) and display matching tables with real-time availability status. |
+| FR-M1-03 | The system shall validate that the selected table and time slot are available and do not overlap with existing reservations or maintenance blocks. |
+| FR-M1-04 | The system shall record valid bookings, generate a unique booking confirmation ID, and update the table status to reserved. |
+
+## Module 2: Check-In, Occupancy & Release Management
+| ID | Requirement Description |
+| :--- | :--- |
+| FR-M2-01 | The system shall allow users to submit a check-in action upon arrival and update the booking status to occupied. |
+| FR-M2-02 | The system shall monitor elapsed time after the reservation start time and automatically release unclaimed tables once the grace period expires. |
+| FR-M2-03 | The system shall log no-show or late check-in events against the user's account according to library policy and return released slots to the available pool. |
+
+## Module 3: Booking History, Modifications & Notifications
+| ID | Requirement Description |
+| :--- | :--- |
+| FR-M3-01 | The system shall retrieve and display a user's upcoming, active, and past table reservations. |
+| FR-M3-02 | The system shall process cancellation or time-slot modification requests when submitted before the policy cut-off time and update slot availability accordingly. |
+| FR-M3-03 | The system shall generate and send timely notifications for booking confirmations, upcoming session reminders, grace-period warnings, and automatic releases. |
+
+## Module 4: Administration & Utilization Reporting
+| ID | Requirement Description |
+| :--- | :--- |
+| FR-M4-01 | The system shall allow authorized library staff and administrators to add, update, or deactivate library zones, tables, operating hours, and booking rules. |
+| FR-M4-02 | The system shall allow authorized staff to review occupancy statuses, handle manual check-ins/releases or policy overrides, and manage user violation records. |
+| FR-M4-03 | The system shall process reservation and occupancy data over a selected date range to generate utilization and peak-hour summary reports
 
 
 # 4. Repository Structure
