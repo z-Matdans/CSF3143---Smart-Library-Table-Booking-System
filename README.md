@@ -30,30 +30,6 @@ The *Smart Library Table Booking System (UMT)* is a campus facility and study-sp
 * *Library Staff and Administrators:* Improves oversight of seating availability, reduces disputes over unattended tables, and supplies occupancy data for space and peak-period management.
 
 ---
-## 1.3 Project Timeline & Milestones
-Week / Date	Milestone / Activity	Status
-WEEK 3: 22/10/2026	PROJECT TITLE & CREATE GITHUB REPOSITORY	DONE
-WEEK 5: 5/11/2026	MILESTONE 1: REQUIREMENTS & USE CASE	-
-WEEK 7: 19/11/2026	MILESTONE 2: SYSTEM DEISGN	-
-WEEK 12: 24/12/2026	FINAL REPORT SUBMISSION	-
-2. Team Structure & Module Roles
-Each group member is responsible for managing the requirements, use case modeling, and UI design for one core module:
-
-No.	Member Name	Matric No.	Assigned Core Module / Function	Key Responsibilities
-1	MUHAMMAD ZAIDAN HARITH BIN ZALATEF	S86355		
-2	MUHAMMAD AZRUL NAUFAL BIN MOHD AZIZI	S85072		
-3	MUHAMMAD AQIL DANISH BIN YUSOFF	S87290		
-4	MUHAMMAD HAZIQ HAIKAL BIN ZAIDI	S85722	
-## 1.3 Project Timeline & Milestones
-
-| Week / Date | Milestone / Activity | Status |
-| :--- | :--- | :--- |
-| WEEK 3: 22/10/2026| PROJECT TITLE & CREATE GITHUB REPOSITORY | DONE|
-| WEEK 5: 5/11/2026 |MILESTONE 1: REQUIREMENTS & USE CASE| -|
-| WEEK 7: 19/11/2026 |MILESTONE 2: SYSTEM DEISGN |-|
-|WEEK 12: 24/12/2026| FINAL REPORT SUBMISSION |-|
----
-
 ## 2. Team Structure & Module Roles
 
 Each group member is responsible for managing the requirements, use case modeling, and UI design for one core module:
@@ -64,6 +40,15 @@ Each group member is responsible for managing the requirements, use case modelin
 | 2 | MUHAMMAD AZRUL NAUFAL BIN MOHD AZIZI | S85072 |
 | 3 | MUHAMMAD AQIL DANISH BIN YUSOFF | S87290 |
 | 4 | MUHAMMAD HAZIQ HAIKAL BIN ZAIDI | S85722 |
+---
+## 1.3 Project Timeline & Milestones
+
+| Week / Date | Milestone / Activity | Status |
+| :--- | :--- | :--- |
+| WEEK 3: 22/10/2026| PROJECT TITLE & CREATE GITHUB REPOSITORY | DONE|
+| WEEK 5: 5/11/2026 |MILESTONE 1: REQUIREMENTS & USE CASE| -|
+| WEEK 7: 19/11/2026 |MILESTONE 2: SYSTEM DEISGN |-|
+|WEEK 12: 24/12/2026| FINAL REPORT SUBMISSION |-|
 ---
 
 ## 3. 
