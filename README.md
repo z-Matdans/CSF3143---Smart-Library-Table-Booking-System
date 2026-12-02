@@ -89,19 +89,19 @@ Functional requirements define the actions the system must take in accepting and
 
 ---
 ### 2.3 Non-Functional Requirement
-| Category | Requirement Title | Description |
-| --- | --- | --- |
-| *Performance* | Fast Booking & Locker Response | Users should not be kept waiting—checking court availability, confirming a slot, and unlocking an equipment locker must happen within 2 seconds during normal usage. |
-| *Availability* | Reliable System & Locker Uptime | The booking platform should remain accessible at least 99.5% of the time, and smart lockers must include backup alerts or manual overrides if the internet connection drops. |
-| *Scalability* | Smooth Peak-Hour Traffic | The system must comfortably support many players booking slots and renting gear at the same time during busy evenings and weekends without slowing down or causing double bookings. |
-| *Security* | Safe Login & Locker Access | User accounts, booking passes, and locker unlock requests must be encrypted and restricted by role (Member, Staff, Admin) so only authorized users can access their reserved facilities and equipment. |
-| *Reliability* | Accurate Booking & Rental Records | Slot reservations, payment deductions, and locker checkout logs must stay properly synced so players are never charged if a locker fails to open or a slot becomes unavailable. |
-| *Usability* | Easy Mobile & Self-Service Use | The booking screen and self-service locker instructions should be clear, mobile-friendly, and easy to read quickly even in bright outdoor fields or dim indoor courts. |
-| *Maintainability* | Organized Code & Documentation | Project files (docs/meetings/, docs/requirements/, docs/design/) and system modules must be neatly structured and documented so each team member can update their part easily. |
-| *Auditability* | Clear Activity & Locker History | Every booking update, locker unlock/return event, and admin change should be automatically logged with timestamps and user details to help resolve disputes or missing gear issues. |
-| *Interoperability* | Smooth Hardware & Payment Sync | The software must communicate reliably with smart locker sensors and connect cleanly with online payment gateways without manual intervention. |
-| *Data Privacy* | Protection of User Information | Personal details, booking history, and payment records of players must be kept confidential and protected against unauthorized access. |
 
+| Category | Requirement Title | Description |
+| :--- | :--- | :--- |
+| *Performance* | Fast Search & Booking Response | Filtering library tables, viewing live slot availability, confirming a booking, and checking in should finish within 2 seconds during normal library use. |
+| *Availability* | Steady System Availability | The booking system should stay accessible at least 99.5% of the time during library hours, and show a clear message if a table or zone is temporarily unavailable. |
+| *Scalability* | Handling Peak Exam Traffic | The system should support many UMT students searching, booking, and checking in at the same time during exam and assignment peaks without slowing down or double-booking tables. |
+| *Security* | UMT Login & Role Control | Login details, sessions, and actions should be protected and limited by role (Student, Library Staff, Admin) so users can only access features meant for them. |
+| *Reliability* | Accurate Booking & Check-In State | Reservations, check-ins, grace-period timers, and automatic releases need to stay in sync so students are not wrongly marked as no-shows or given conflicting slots. |
+| *Usability* | Easy Use on Phone or Laptop | The layout should work smoothly on mobile screens and laptops so students moving around PSNZ can find or manage a table quickly without confusion. |
+| *Maintainability* | Clean Project & Repo Structure | Source code and repository folders (`docs/meetings/`, `docs/requirements/`, `docs/design/`) should be neatly arranged so every group member can update their module easily. |
+| *Auditability* | Clear Action & Change Logs | Bookings, changes, cancellations, check-ins, auto-releases, and staff overrides should be logged with time and user info to help resolve disputes or review rule breaches. |
+| *Interoperability* | Smooth System & Data Sync | The system should connect reliably with UMT login, database storage, and occupancy tracking so table availability stays up to date without manual rework. |
+| *Data Privacy* | Student Data Protection | Student profiles, booking records, and penalty logs should be kept safe from unauthorized access and handled properly according to university privacy rules. |
 # 4. Repository Structure
 * `docs/meetings/` – Meeting minutes & discussion logs
 * `docs/requirements/` – Stakeholder interview notes, survey results & requirement specs
