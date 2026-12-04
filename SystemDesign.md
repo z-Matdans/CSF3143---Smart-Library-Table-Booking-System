@@ -6,9 +6,9 @@
 
 | Actors	| Responsibilities |
 | :-- | :-- |
-|UMT Student	|Search available tables, make bookings, check in, view booking history, cancel or modify bookings.|
-|Library Staff|	Monitor table occupancy, perform manual check-in or release, and manage user violations.|
-|Administrator	|Manage library zones, tables, operating hours, booking rules and generate utilization reports.|
+| UMT Student	| Search available tables, make bookings, check in, view booking history, cancel or modify bookings. |
+| Library Staff |	Monitor table occupancy, perform manual check-in or release, and manage user violations. |
+| Administrator	| Manage library zones, tables, operating hours, booking rules and generate utilization reports. |
 
 ---
 
@@ -26,5 +26,5 @@
 
 ---
 
-# 2. Interface Design
+## 2. Interface Design
 ---
