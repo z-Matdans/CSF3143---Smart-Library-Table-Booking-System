@@ -28,4 +28,4 @@
 
 ## 2. Interface Design
 ---
-- Point 1
+- code untuk bullet point ( "-" lepastu space terus tulis point )
