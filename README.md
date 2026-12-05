@@ -47,7 +47,7 @@ Each group member is responsible for managing the requirements, use case modelin
 | :--- | :--- | :--- |
 | WEEK 3: 22/10/2026| PROJECT TITLE & CREATE GITHUB REPOSITORY | DONE |
 | WEEK 5: 5/11/2026 |MILESTONE 1: REQUIREMENTS & USE CASE| DONE |
-| WEEK 7: 19/11/2026 |MILESTONE 2: SYSTEM DEISGN |-|
+| WEEK 7: 19/11/2026 |MILESTONE 2: SYSTEM DEISGN | DONE |
 |WEEK 12: 24/12/2026| FINAL REPORT SUBMISSION |-|
 ---
 
