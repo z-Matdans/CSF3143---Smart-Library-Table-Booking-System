@@ -110,8 +110,5 @@ Functional requirements define the actions the system must take in accepting and
 | *Reliability* | Accurate Booking & Check-In State | Reservations, check-ins, grace-period timers, and automatic releases need to stay in sync so students are not wrongly marked as no-shows or given conflicting slots. |
 | *Usability* | Easy Use on Phone or Laptop | The layout should work smoothly on mobile screens and laptops so students moving around PSNZ can find or manage a table quickly without confusion. |
 
-# 4. Repository Structure
-* `docs/meetings/` – Meeting minutes & discussion logs
-* `docs/requirements/` – Stakeholder interview notes, survey results & requirement specs
-* `docs/design/` – UML Use Case Diagrams & UI wireframes/mockups
+---
 
