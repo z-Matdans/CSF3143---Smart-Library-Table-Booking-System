@@ -36,10 +36,10 @@ Each group member is responsible for managing the requirements, use case modelin
 
 | No. | Member Name | Matric No. | Assigned Core Module / Function | Key Responsibilities |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | MUHAMMAD ZAIDAN HARITH BIN ZALATEF | S86355 | 
-| 2 | MUHAMMAD AZRUL NAUFAL BIN MOHD AZIZI | S85072 |
-| 3 | MUHAMMAD AQIL DANISH BIN YUSOFF | S87290 |
-| 4 | MUHAMMAD HAZIQ HAIKAL BIN ZAIDI | S85722 |
+| 1 | MUHAMMAD ZAIDAN HARITH BIN ZALATEF | S86355 | Module 1: Table Discovery & Slot Booking | Main focus on Requirements: Ran the student survey and PSNZ staff interviews, wrote Functional & Non-Functional Requirements (focused on Module 1), and helped out with other parts of the report. |
+| 2 | MUHAMMAD AZRUL NAUFAL BIN MOHD AZIZI | S85072 | Module 2: CheckIn, Occupancy & Release Management | Main focus on Requirements: Helped with staff interviews, went through the survey results, wrote Functional & Non-Functional Requirements (focused on Module 2), and pitched in on documentation. |
+| 3 | MUHAMMAD AQIL DANISH BIN YUSOFF | S87290 | Module 3: Booking History, Modifications & Notifications | Main focus on Use Case & Design: Built Use Case Diagrams, Use Case Descriptions, and UI/System Design (focused on Module 3), while helping with other modeling work. | 
+| 4 | MUHAMMAD HAZIQ HAIKAL BIN ZAIDI | S85722 | Module 4: Administration & Utilization Reporting | Main focus on Use Case & Design: Built Use Case Diagrams, Use Case Descriptions, and UI/System Design (focused on Module 4), while helping with other design tasks. |
 ---
 #### 1.3.1 Project Timeline & Milestones
 
